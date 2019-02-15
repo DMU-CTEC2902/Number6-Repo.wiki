@@ -1,0 +1,1 @@
+ My role in the team is a developer, I will be responsible for taking ownership of one or more issues in the project. 
