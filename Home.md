@@ -1,1 +1,5 @@
 Welcome to the Number6-Repo wiki!
+
+Team 6 scenario: the scenario we have decided to go for in the end is a "Article/Story Website". it has been requested of us to create a website that enables users to write stories and articles, in which the website must deem users the ability to leave comments on their own stories, as well as other users stories to create discussion and conversation. Each user should have a profile page that gathers all their stories and comments together. the homepage of this website requires a list of all stories arranged by the date they were last modified, with the most recent stories at the top. Additionally, a up and down vote feature will be put in place in order to list them by popularity.
+
+stories should be tagged with keywords so that any story with matching keywords can be grouped together. this system will grant users the ability to preview, edit and delete their stories. users can rely on the system to keep track of all the different versions. the admin will have the ability to search and browse through all stories.
