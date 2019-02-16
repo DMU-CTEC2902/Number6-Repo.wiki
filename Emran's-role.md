@@ -1,4 +1,4 @@
-# For this assignment we have chosen to do the link sharing/ content aggregation site. 
+# For this assignment we have chosen to do the link sharing/ content aggregation site, the website will contain articles from many different categories. 
  
 ## My role in the team is a developer, I will be responsible for taking ownership of one or more issues in the project. I will be responsible for:
 
