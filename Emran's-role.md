@@ -4,6 +4,6 @@
 
 ### A. To be able to search the whole site and filter the results by topic and tags.
 ### B. To embed tweets about the topics from relevant famous people on each topic page.
-###C. Coding and classes.
+### C. Coding and classes.
 
- 
+
