@@ -5,6 +5,6 @@
 ### A. To be able to search the whole site and filter the results by topic and tags.
 ### B. To embed tweets about the topics from relevant famous people on each topic page.
 ### C. To make sure the code is readable, maintainable and that there are test for all the coding. 
-### D. classes follow the same design as the system analysts and follow the OO principles. 
+### D. Classes follow the same design as the system analysts and follow the OO principles. 
 
 
