@@ -1,0 +1,5 @@
+* For the group project my role is to be the System Analyst/Coordinator a. For this role I will be analysing everything going on within the system and guiding the developers by telling them to do certain things within the actual system itself. 
+
+* I will also make sure the project information on GitHub looks nice and organised and not messy and clustered. I will make sure that everything is in place and going smoothly and I will also try to make sure that everyone understands the coding which goes on within the system. 
+
+* I will also be designing the system and I will keep the system documented by designing plans such as an entity relationship and also a storyboard. When I say designing the system I am talking about Bootstrap and this is basically the colour and the layout of the website. 
